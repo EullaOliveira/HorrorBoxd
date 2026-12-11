@@ -5,6 +5,8 @@ Um site feito para quem gosta de filmes de terror!
 
 O **HorrorBoxd** é um projeto desenvolvido por mim e Daniel Rodrigues, com a ideia de criar uma plataforma onde fosse possível conhecer filmes de terror, ver suas informações, avaliar e conferir um ranking dos mais bem avaliados.
 
+Link de acesso online: horrorboxd.netlify.app
+
 ## 🩸 Sobre o projeto
 
 Esse projeto foi desenvolvido como parte das atividades do curso Técnico Integrado em Informática para Internet do IFRN. (1° ano)
@@ -29,4 +31,3 @@ A proposta era colocarmos em prática o que aprendemos sobre desenvolvimento web
 - Daniel Rodrigues
 
 Projeto desenvolvido no curso Técnico Integrado em Informática para Internet — IFRN.
-Link para acesso online: 
