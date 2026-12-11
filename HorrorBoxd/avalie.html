@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HorrorBoxd</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Jersey+25&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+    </style>
+    <link rel="icon" href="./imagens/HorrorBoxd.png" type="image/x-icon">
+    <link rel="stylesheet" href="./geral.css">
+</head>
+
+<body>
+    <!-- CABEÇALHO / MENU -->
+    <header>
+
+        <nav>
+            <img src="./imagens/HB_TG_BRANCO.png" alt="Logomarca HorrorBoxd">
+            <ol>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="filmes.html">Filmes</a></li>
+                <li><a href="avalie.html"><span>Avalie</span></a></li>
+                <li><a href="ranking.html">Ranking</a></li>
+            </ol>
+        </nav>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+        <!-- APRESENTAÇÃO -->
+        <section id="apresentacao3">
+            <h1> AVALIE UM <br><span>FILME</span></h1>
+            <p>
+                Cada história desperta sensações diferentes, e cada espectador tem uma maneira de enxergar o terror.
+                Registre sua experiência, dê sua nota e ajude outros a escolherem o próximo filme.
+            </p>
+        </section>
+        <section>
+
+            <section>
+
+                <form id="formulario">
+
+                    <!-- I. ESCOLHA SEU FILME -->
+                    <section id="escolha_filme">
+                        <div>
+                            <h2><span>I.</span> ESCOLHA SEU FILME</h2>
+
+                            <label for="filme-selecao">
+                                Selecione o filme que você deseja avaliar:
+                            </label>
+                            <br>
+
+                            <select name="filme-selecao" id="filme-selecao" required>
+                                <option value="nada">Selecione um filme...</option>
+                                <option value="A_Hora_do_Mal">A Hora do Mal</option>
+                                <option value="Anaconda">Anaconda</option>
+                                <option value="Backrooms">Backrooms</option>
+                                <option value="Bird_Box">Bird Box</option>
+                                <option value="Faça_Ela_Voltar">Faça Ela Voltar</option>
+                                <option value="Fale_Comigo">Fale Comigo</option>
+                                <option value="Hush_A_Morte_Ouve">Hush: A Morte Ouve</option>
+                                <option value="Invocação1">Invocação do Mal</option>
+                                <option value="Invocação2">Invocação do Mal 2</option>
+                                <option value="Invocação3">Invocação do Mal 3: A Ordem do Demônio</option>
+                                <option value="Invocação4">Invocação do Mal 4: O Último Ritual</option>
+                                <option value="It1">It: A Coisa</option>
+                                <option value="It2">It: Capítulo Dois</option>
+                                <option value="M3GAN">M3GAN</option>
+                                <option value="O_Telefone_Preto">O Telefone Preto</option>
+                                <option value="O_Telefone_Preto2">O Telefone Preto 2</option>
+                                <option value="Outra_Mamãe">Outra Mamãe</option>
+                                <option value="Premonição">Premonição</option>
+                                <option value="Premonição2">Premonição 2</option>
+                                <option value="Premonição3">Premonição 3</option>
+                                <option value="Premonição4">Premonição 4</option>
+                                <option value="Premonição5">Premonição 5</option>
+                                <option value="Premonição6">Premonição 6: Laços de Sangue</option>
+                                <option value="Quando_as_Luzes_se_Apagam">Quando as Luzes se Apagam</option>
+                                <option value="Sorria">Sorria</option>
+                                <option value="Sorria2">Sorria 2</option>
+                                <option value="Um_Lugar_Silencioso">Um Lugar Silencioso</option>
+                                <option value="Um_Lugar_Silencioso_PII">Um Lugar Silencioso: Parte II</option>
+                                <option value="Until_Dawn">Until Dawn</option>
+                            </select>
+                        </div>
+
+                        <!-- INFO DO FILME SELECIONADO -->
+                        <div id="div_filme">
+                            <img src="" alt="" id="poster">
+
+                            <div>
+                                <h3 id="titulo"></h3>
+                                <p id="ano_genero"></p>
+                                <p id="sinopse"></p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- II. DEIXE SUA MARCA -->
+                    <section id="deixe_sua_marca">
+                        <h2><span>II.</span> DEIXE SUA MARCA</h2>
+
+                        <!-- ESTRELINHAS -->
+                        <div id="nota">
+                            <p>Quantas estrelas você dá ao filme?</p>
+
+                            <div class="estrelas">
+                                <input type="radio" name="nota" id="estrela5" value="5" required>
+                                <label for="estrela5">★</label>
+
+                                <input type="radio" name="nota" id="estrela4" value="4">
+                                <label for="estrela4">★</label>
+
+                                <input type="radio" name="nota" id="estrela3" value="3">
+                                <label for="estrela3">★</label>
+
+                                <input type="radio" name="nota" id="estrela2" value="2">
+                                <label for="estrela2">★</label>
+
+                                <input type="radio" name="nota" id="estrela1" value="1">
+                                <label for="estrela1">★</label>
+                            </div>
+                        </div>
+
+                        <!-- DATA -->
+                        <div class="data">
+                            <label for="data">Quando você assistiu?</label>
+                            <input type="date" id="data" name="data">
+                        </div>
+
+                        <!-- RECOMENDAÇÃO -->
+                        <fieldset id="recomendacao">
+                            <legend>Você recomenda este filme?</legend>
+                            <input type="radio" name="recomenda" id="sim" value="sim" required>
+                            <label for="sim">Sim</label>
+
+                            <input type="radio" name="recomenda" id="nao" value="nao">
+                            <label for="nao">Não</label>
+                        </fieldset>
+                    </section>
+
+                    <!-- Comentário -->
+                    <section id="comentario">
+                        <label for="avaliacao">Sua avaliação (opcional):</label>
+                        <textarea name="avaliacao" id="avaliacao"></textarea>
+                    </section>
+
+                    <button type="submit">PUBLICAR AVALIAÇÃO</button>
+
+                </form>
+
+            </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>Desenvolvido por @Daniel & @Eulla | Todos os direitos reservados</p>
+        <div>
+            <a href="https://portal.ifrn.edu.br/"><img src="./imagens/ifrn.png" alt="IFRN"></a>
+            <a href="https://diatinf.ifrn.edu.br/"><img src="./imagens/diatinf.png" alt="DIATINF"></a>
+            <a href="https://www.instagram.com/infoweb.2026/"><img src="./imagens/instagram.png" alt="Instagram"></a>
+        </div>
+    </footer>
+    <script src="./script_geral.js"></script>
+</body>
+
+</html>
